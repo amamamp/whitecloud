@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="whitecloud loader/whitecloud loader.vcxproj" Id="8facb41b-f8a0-4164-8914-593da4bce213" />
+</Solution>
